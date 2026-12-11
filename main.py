@@ -2,6 +2,7 @@
 
 Writes the entry's one line to /output/entry.txt.
 Deterministic: the same fixed line on every run, stdlib only.
+The line is 173 characters, inside the gate's 1-199 limit.
 """
 
 LINE = (
